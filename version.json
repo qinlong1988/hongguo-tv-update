@@ -1,7 +1,7 @@
 {
-    "apk":  "hongguo-10059.apk",
-    "build":  10059,
+    "apk":  "hongguo-10060.apk",
+    "build":  10060,
     "force":  false,
-    "name":  "1.0.59",
-    "notes":  "1、修复小米盒子等设备检查更新时被过期镜像缓存误判为“已是最新版本”\n2、更新检查改为并发请求多个更新源（GitHub Pages 与 jsDelivr）并取最高版本\n3、安装包下载改用 jsDelivr 默认分支地址，发布后立即生效"
+    "name":  "1.0.60",
+    "notes":  "1、修复小米盒子等设备检查更新误报“已是最新版本”\n2、更新检查并发请求 GitHub Pages 与 jsDelivr 多个更新源并取最高版本\n3、更新源改用 jsDelivr 版本标签 @latest，发布后即时刷新缓存\n4、下载安装包默认走 jsDelivr @latest 节点，失败时自动切换备用源"
 }
